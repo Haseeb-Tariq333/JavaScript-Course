@@ -1,0 +1,22 @@
+#h1 {
+    color: red;
+}
+
+body {
+    background-color: aqua;
+}
+
+button{
+    color: blue;
+    font-style: oblique;
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    color: blue;
+    border-color: black;
+    margin: 5px;
+    text-align: center;
+}
